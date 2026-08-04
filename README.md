@@ -14,4 +14,14 @@ Xin chào! Mình là **Đặng Võ Hồng Anh**, hiện đang là sinh viên ng�
 
 Mình luôn mong muốn được trau dồi thêm kiến thức chuyên môn, rèn luyện kỹ năng lập trình và tích lũy kinh nghiệm thực tế thông qua các bài tập, dự án cá nhân cũng như các dự án nhóm.
 
+## 🎯 Mục tiêu
+
+* Nâng cao kỹ năng lập trình và phát triển phần mềm.
+* Tìm hiểu thêm về quy trình phát triển phần mềm.
+* Rèn luyện kỹ năng làm việc nhóm và quản lý dự án.
+* Tích lũy kinh nghiệm để trở thành một kỹ sư phần mềm trong tương lai.
+
+---
+
+✨ **Cảm ơn bạn đã ghé thăm repository của mình!**
 
